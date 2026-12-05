@@ -7,7 +7,7 @@ export default defineConfig({
   "src/**/*.test.ts",
 ],
 exclude: [
-  "src/core/typing/tests/speed.test.ts",
+  
   "src/core/typing/tests/errors.test.ts",
 ],
     clearMocks: true,
