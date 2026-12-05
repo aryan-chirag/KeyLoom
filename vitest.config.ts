@@ -6,10 +6,7 @@ export default defineConfig({
     include: [
   "src/**/*.test.ts",
 ],
-exclude: [
-  
-  "src/core/typing/tests/errors.test.ts",
-],
+exclude: [],
     clearMocks: true,
   },
 });
