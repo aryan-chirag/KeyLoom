@@ -3,6 +3,7 @@ import type { TypingExerciseViewModel } from "../../../core/typing/metrics/typin
 import { TypingPassage } from "./typing-passage";
 import { TypingStats } from "./typing-stats";
 
+import "../styles/typing-workspace.css";
 interface TypingWorkspaceProps {
   targetText: string;
   typedText: string;
